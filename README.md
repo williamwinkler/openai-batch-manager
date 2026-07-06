@@ -1,3 +1,5 @@
+>OBS: This is not production ready, please use with caution!
+
 # OpenAI Batch Manager
 
 OpenAI Batch Manager is a self-hosted application that turns the [OpenAI Batch API](https://developers.openai.com/api/docs/guides/batch/) into a single intake workflow:
