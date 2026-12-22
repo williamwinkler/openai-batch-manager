@@ -62,7 +62,7 @@ The checked-in `docker-compose.yml` runs the application container only. You nee
 ```bash
 cp .env.example .env
 # edit .env and set OPENAI_API_KEY
-# set DATABASE_URL if your Postgres is not on localhost:5432
+# set DATABASE_URL_DOCKER if your Postgres is not reachable at host.docker.internal:5432
 docker compose up -d --build
 ```
 
@@ -170,6 +170,7 @@ RABBITMQ_INPUT_QUEUE=batch_requests
 | `DATABASE_URL_DOCKER` | No | Docker-only override for the containerized app connection string. |
 | `PORT` | No | HTTP port. Defaults to `4000` in app config, `4001` in `docker-compose.yml`. |
 | `RABBITMQ_URL` | No | Enables RabbitMQ output delivery, and input consumption if `RABBITMQ_INPUT_QUEUE` is set. |
+| `RABBITMQ_URL_DOCKER` | No | Docker-only override for the containerized app RabbitMQ connection string (`docker-compose.yml`). |
 | `RABBITMQ_INPUT_QUEUE` | No | Enables RabbitMQ intake from this queue name. |
 | `SECRET_KEY_BASE` | No | Recommended for persistent production deployments; auto-generated if omitted. |
 
